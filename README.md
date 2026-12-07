@@ -1,6 +1,3 @@
-# adr-architecture-decision-records
-Architecture decision records to show my decision making approach 
-
 # Architecture Decision Records (ADRs)
 
 ADRs for some of the systems I've built or helped build across cloud, data, GenAI, and LLM evals and the decisions behind them.
