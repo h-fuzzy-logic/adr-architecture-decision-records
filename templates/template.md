@@ -7,14 +7,6 @@
 
 What problem needed solving? What constraints applied (time, budget, compliance, missing information, team skills)?
 
-## Options considered
-
-### Option 1 
-short description. Pros, cons.
-
-### Option 2
-short description. Pros, cons.
-
 ## Decision
 
 Choice, in one or two sentences.
@@ -24,6 +16,14 @@ Choice, in one or two sentences.
 Why this option won. List any assumptions and what they were based on.
 What this made simpler
 What this made harder or more expensive
+
+## Options considered
+
+### Option 1 
+short description. Pros, cons.
+
+### Option 2
+short description. Pros, cons.
 
 ## Consequences
 - **Revisit if:** the conditions that would change this decision
