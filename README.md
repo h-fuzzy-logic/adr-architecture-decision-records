@@ -5,7 +5,7 @@ ADRs for some of the systems I've built or helped build across cloud, data, GenA
 Each system has a short overview and its own decision records. The goal is to show how I think through architectural tradeoffs.
 
 ## Systems
-
+- [AI Platform Migration: Azure to AWS](systems/ai-platform-migration/README.md)
 
 ## Structure
 
