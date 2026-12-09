@@ -17,3 +17,4 @@ Migrated a multi-tenant AI agent platform from Azure to AWS to remove a model AP
 
 - [0001: One DynamoDB table per tenant](0001-one-dynamodb-table-per-tenant.md)
 - [0002: Bedrock Inference Profiles for data sovereignty](0002-bedrock-canadian-inference.md)
+- [0003: DynamoDB streams for analytics](0003-dynamodb-streams-for-analytics.md)
